@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Test Favorite Resep</title>
+</head>
+<body>
+<h1>Test Favorite Resep</h1>
+<!-- untuk tombol test -->
+<button onclick="saveTestRecipe()">Simpan Resep Test (Pempek)</button>
+<button onclick="clearStorage()">Hapus Semua Favorite</button>
+<!-- untuk hasil -->
+<div id="status"></div>
+
+<script>
+// untuk simpan test
+function saveTestRecipe() {
+    let savedRecipes = JSON.parse(localStorage.getItem('savedRecipes')) || {};
+    savedRecipes['pempek'] = {
+        name: 'Pempek',
+        savedAt: new Date().toISOString()
+    };
+    localStorage.setItem('savedRecipes', JSON.stringify(savedRecipes));
+    document.getElementById('status').innerHTML = 'Resep Pempek telah disimpan! Buka <a href="simpanan.html">halaman Favorite</a> untuk melihat.';
+}
+
+// untuk hapus test
+function clearStorage() {
+    localStorage.removeItem('savedRecipes');
+    document.getElementById('status').innerHTML = 'Semua Favorite telah dihapus.';
+}
+</script>
+</body>
+</html>

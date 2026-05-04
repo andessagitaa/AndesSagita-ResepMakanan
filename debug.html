@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!-- untuk debug -->
+<title>Debug LocalStorage</title>
+</head>
+<body>
+<h1>Debug LocalStorage</h1>
+<!-- untuk hasil -->
+<div id="output"></div>
+
+<script>
+// untuk ambil data
+const output = document.getElementById('output');
+const savedRecipes = JSON.parse(localStorage.getItem('savedRecipes')) || {};
+
+// untuk tampilkan data
+output.innerHTML = '<h2>Isi localStorage savedRecipes:</h2>';
+output.innerHTML += '<pre>' + JSON.stringify(savedRecipes, null, 2) + '</pre>';
+
+// untuk cek data
+if (Object.keys(savedRecipes).length === 0) {
+    output.innerHTML += '<p><strong>Tidak ada resep yang tersimpan!</strong></p>';
+} else {
+    output.innerHTML += '<p>Ada ' + Object.keys(savedRecipes).length + ' resep tersimpan.</p>';
+}
+</script>
+</body>
+</html>

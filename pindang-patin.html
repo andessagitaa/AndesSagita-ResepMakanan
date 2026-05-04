@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pindang Patin Palembang - Dapur Nusantara</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" href="images/LOGO-circle.png">
+</head>
+
+<body>
+
+<!-- untuk header -->
+<header>
+    <div class="brand">
+<div class="brand-mark">
+<img src="images/LOGO-circle.png" alt="Logo Dapur Nusantara" class="brand-logo">
+</div>
+<h1>Dapur Nusantara</h1>
+</div>
+    <!-- untuk navbar -->
+<nav>
+        <a href="index.html">Home</a>
+        <a href="kategori.html">Kategori</a>
+        <a href="simpanan.html">Favorite</a>
+    </nav>
+</header>
+
+<!-- untuk isi resep -->
+<div class="container detail-page">
+
+    <!-- untuk kotak resep -->
+    <div class="card detail" data-recipe="pindang-patin">
+        <h1 style="text-align: center;">Pindang Patin</h1>
+        <br>
+        <!-- untuk tombol simpan -->
+        <button class="save-btn" type="button" onclick="toggleSaveRecipe('pindang-patin')" aria-label="Simpan ke Favorite" title="Simpan ke Favorite">
+            <svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.25 21 12 17.25 6.75 21V5.25A1.5 1.5 0 0 1 8.25 3.75h7.5a1.5 1.5 0 0 1 1.5 1.5V21Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+        </button>
+        <!-- untuk gambar resep -->
+        <img src="images/pindang-patin.jpg" alt="Pindang Patin">
+
+        <!-- untuk deskripsi resep -->
+        <p class="desc">
+            Pindang Patin adalah masakan khas Palembang dengan kuah asam pedas
+            yang segar, menggunakan ikan patin dan rempah khas Nusantara.
+        </p>
+
+        <!-- untuk bahan -->
+        <div class="section">
+            <h3>Bahan Utama</h3>
+            <ul>
+                <li>1 ekor ikan patin (potong-potong)</li>
+                <li>2 liter air</li>
+                <li>2 batang serai (memarkan)</li>
+                <li>3 lembar daun salam</li>
+                <li>2 cm jahe (memarkan)</li>
+                <li>2 buah tomat (iris)</li>
+                <li>2 sdm air asam jawa</li>
+                <li>Garam dan gula merah secukupnya</li>
+            </ul>
+        </div>
+
+        <!-- untuk isi resep -->
+        <div class="section">
+            <h3>Bumbu Halus</h3>
+            <ul>
+                <li>4 siung bawang merah</li>
+                <li>3 siung bawang putih</li>
+                <li>4 cabai merah besar</li>
+                <li>2 cabai rawit (opsional)</li>
+            </ul>
+        </div>
+
+        <!-- untuk langkah -->
+        <div class="section">
+            <h3>Cara Membuat</h3>
+            <ol>
+                <li>Rebus air bersama serai, daun salam, dan jahe hingga harum.</li>
+                <li>Masukkan bumbu halus, lalu aduk rata.</li>
+                <li>Tambahkan cabai, tomat, dan gula merah, lalu masak hingga mendidih.</li>
+                <li>Masukkan ikan patin, lalu masak 10 sampai 15 menit hingga matang.</li>
+                <li>Tambahkan air asam jawa dan garam, lalu koreksi rasa.</li>
+                <li>Sajikan hangat dengan nasi putih.</li>
+            </ol>
+        </div>
+
+        <!-- untuk tombol kembali -->
+        <a href="index.html" class="btn">&larr; Kembali ke Home</a>
+    </div>
+
+</div>
+
+<!-- untuk footer -->
+<footer>
+    <p>&copy; 2026 Dapur Nusantara</p>
+</footer>
+<script src="js/recipe-data.js"></script>
+<script src="js/recipes.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Martabak HAR Palembang - Dapur Nusantara</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" href="images/LOGO-circle.png">
+</head>
+
+<body>
+
+<!-- untuk header -->
+<header>
+    <div class="brand">
+<div class="brand-mark">
+<img src="images/LOGO-circle.png" alt="Logo Dapur Nusantara" class="brand-logo">
+</div>
+<h1>Dapur Nusantara</h1>
+</div>
+    <!-- untuk navbar -->
+<nav>
+        <a href="index.html">Home</a>
+        <a href="kategori.html">Kategori</a>
+        <a href="simpanan.html">Favorite</a>
+    </nav>
+</header>
+
+<!-- untuk isi resep -->
+<div class="container detail-page">
+
+    <!-- untuk kotak resep -->
+    <div class="card detail" data-recipe="martabak-har">
+        <h1 style="text-align: center;">Martabak HAR</h1>
+        <br>
+        <!-- untuk tombol simpan -->
+        <button class="save-btn" type="button" onclick="toggleSaveRecipe('martabak-har')" aria-label="Simpan ke Favorite" title="Simpan ke Favorite">
+            <svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.25 21 12 17.25 6.75 21V5.25A1.5 1.5 0 0 1 8.25 3.75h7.5a1.5 1.5 0 0 1 1.5 1.5V21Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+        </button>
+        <!-- untuk gambar resep -->
+        <img src="images/martabak-har.jpg" alt="Martabak HAR">
+
+        <!-- untuk deskripsi resep -->
+        <p class="desc">
+            Martabak HAR adalah martabak telur khas Palembang dengan kulit tipis,
+            isian daging dan udang, serta cita rasa gurih yang khas.
+        </p>
+
+        <!-- untuk bahan -->
+        <div class="section">
+            <h3>Bahan Kulit</h3>
+            <ul>
+                <li>250 gr tepung terigu</li>
+                <li>200 ml air</li>
+                <li>1 sdt garam</li>
+                <li>1 sdm minyak goreng</li>
+            </ul>
+        </div>
+
+        <!-- untuk bahan -->
+        <div class="section">
+            <h3>Bahan Isian</h3>
+            <ul>
+                <li>300 gr daging sapi cincang</li>
+                <li>100 gr udang cincang</li>
+                <li>3 butir telur</li>
+                <li>2 batang daun bawang</li>
+                <li>3 siung bawang putih</li>
+                <li>1 sdm kecap manis</li>
+                <li>Garam, lada, dan penyedap</li>
+            </ul>
+        </div>
+
+        <!-- untuk langkah -->
+        <div class="section">
+            <h3>Cara Membuat</h3>
+            <ol>
+                <li>Campur bahan kulit, uleni hingga kalis, lalu diamkan 30 menit.</li>
+                <li>Campur semua bahan isian hingga rata.</li>
+                <li>Goreng kulit tipis di teflon.</li>
+                <li>Masukkan isian ke tengah, lalu lipat rapi.</li>
+                <li>Goreng hingga kedua sisi matang dan kecokelatan.</li>
+            </ol>
+        </div>
+
+        <!-- untuk tombol kembali -->
+        <a href="index.html" class="btn">&larr; Kembali ke Home</a>
+    </div>
+
+</div>
+
+<!-- untuk footer -->
+<footer>
+    <p>&copy; 2026 Dapur Nusantara</p>
+</footer>
+<script src="js/recipe-data.js"></script>
+<script src="js/recipes.js"></script>
+
+</body>
+</html>
+

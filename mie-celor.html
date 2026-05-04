@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mie Celor Palembang - Dapur Nusantara</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" href="images/LOGO-circle.png">
+</head>
+
+<body>
+
+<!-- untuk header -->
+<header>
+    <div class="brand">
+<div class="brand-mark">
+<img src="images/LOGO-circle.png" alt="Logo Dapur Nusantara" class="brand-logo">
+</div>
+<h1>Dapur Nusantara</h1>
+</div>
+    <!-- untuk navbar -->
+<nav>
+        <a href="index.html">Home</a>
+        <a href="kategori.html">Kategori</a>
+        <a href="simpanan.html">Favorite</a>
+    </nav>
+</header>
+
+<!-- untuk isi resep -->
+<div class="container detail-page">
+
+    <!-- untuk kotak resep -->
+    <div class="card detail" data-recipe="mie-celor">
+        <h1 style="text-align: center;">Mie Celor</h1>
+        <br>
+        <!-- untuk tombol simpan -->
+        <button class="save-btn" type="button" onclick="toggleSaveRecipe('mie-celor')" aria-label="Simpan ke Favorite" title="Simpan ke Favorite">
+            <svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.25 21 12 17.25 6.75 21V5.25A1.5 1.5 0 0 1 8.25 3.75h7.5a1.5 1.5 0 0 1 1.5 1.5V21Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+        </button>
+        <!-- untuk gambar resep -->
+        <img src="images/mie-celor.jpg" alt="Mie Celor">
+
+        <!-- untuk deskripsi resep -->
+        <p class="desc">
+            Mie Celor adalah hidangan khas Palembang berupa mie telur dengan kuah santan
+            kental dan kaldu udang yang gurih, disajikan dengan tauge dan telur.
+        </p>
+
+        <!-- untuk bahan -->
+        <div class="section">
+            <h3>Bahan Utama</h3>
+            <ul>
+                <li>200 gr mie telur</li>
+                <li>150 gr udang cincang</li>
+                <li>100 gr tauge</li>
+                <li>2 batang daun bawang</li>
+                <li>2 butir telur (kocok lepas)</li>
+                <li>500 ml santan kental</li>
+                <li>1 liter kaldu udang atau ayam</li>
+            </ul>
+        </div>
+
+        <!-- untuk isi resep -->
+        <div class="section">
+            <h3>Bumbu Halus</h3>
+            <ul>
+                <li>3 siung bawang putih</li>
+                <li>2 siung bawang merah</li>
+                <li>1 sdt lada</li>
+                <li>1 sdt kaldu bubuk</li>
+            </ul>
+        </div>
+
+        <!-- untuk langkah -->
+        <div class="section">
+            <h3>Cara Membuat</h3>
+            <ol>
+                <li>Rebus mie hingga matang, lalu tiriskan.</li>
+                <li>Tumis bumbu halus sampai harum, lalu masukkan udang.</li>
+                <li>Tuang kaldu dan santan, lalu masak hingga mendidih.</li>
+                <li>Masukkan tauge, daun bawang, dan telur sambil diaduk.</li>
+                <li>Tambahkan garam dan gula sesuai selera.</li>
+                <li>Sajikan mie dengan kuah panas dan taburan bawang goreng.</li>
+            </ol>
+        </div>
+
+        <!-- untuk tombol kembali -->
+        <a href="index.html" class="btn">&larr; Kembali ke Home</a>
+    </div>
+
+</div>
+
+<!-- untuk footer -->
+<footer>
+    <p>&copy; 2026 Dapur Nusantara</p>
+</footer>
+<script src="js/recipe-data.js"></script>
+<script src="js/recipes.js"></script>
+
+</body>
+</html>
+

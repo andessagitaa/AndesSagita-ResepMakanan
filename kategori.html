@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kategori Resep</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" href="images/LOGO-circle.png">
+</head>
+
+<body>
+
+<!-- untuk header -->
+<header>
+<div class="brand">
+<div class="brand-mark">
+<img src="images/LOGO-circle.png" alt="Logo Dapur Nusantara" class="brand-logo">
+</div>
+<h1>Dapur Nusantara</h1>
+</div>
+
+<!-- untuk navbar -->
+<nav>
+<a href="index.html">Home</a>
+<a href="kategori.html">Kategori</a>
+<a href="simpanan.html">Favorite</a>
+</nav>
+</header>
+
+<!-- untuk isi utama -->
+<div class="container">
+
+<h2>Lagi Laper? Yuk Jelajahi Rasa Nusantara! 🍜🔥</h2>
+
+<!-- untuk pilihan kategori -->
+<div class="category-panel">
+<div class="category-list" id="category-list"></div>
+<p class="category-description" id="category-description">Temukan beragam resep khas Indonesia yang kaya akan rasa, tradisi, dan kehangatan. Dari hidangan berkuah yang menggugah selera hingga camilan manis yang memanjakan lidah—semua ada di sini.</p>
+</div>
+
+<!-- untuk tampilan awal -->
+<section class="category-showcase" id="category-showcase">
+<div class="category-showcase-copy">
+<span class="section-badge">Inspirasi Menu</span>
+<h3>Rasa Palembang yang Bikin Nagih Banget! 😍</h3>
+<p>Nikmati kekayaan rasa khas Palembang yang terkenal dengan perpaduan gurih, asam, dan manis yang sempurna. Cocok untuk hidangan keluarga maupun sajian istimewa di momen spesial.</p>
+<div class="showcase-pill-list">
+<span class="showcase-pill">Kuah Gurih</span>
+<span class="showcase-pill">Tekstur Lembut</span>
+<span class="showcase-pill">Favorit Keluarga</span>
+</div>
+</div>
+
+<div class="category-showcase-media">
+<article class="showcase-video-shell">
+<div class="showcase-video-frame">
+<video autoplay muted loop playsinline poster="images/pempek.jpg">
+<source src="video/web.mp4" type="video/mp4">
+</video>
+</div>
+<div class="showcase-video-caption">
+<span class="showcase-caption-label">Video Pilihan</span>
+<p>Masak Gampang, Makan Puas! 😎🍽️</p>
+</div>
+</article>
+
+<div class="showcase-photo-stack">
+<article class="showcase-photo-card">
+<img src="images/pempek.jpg" alt="Pempek Palembang">
+<div>
+<strong>Pempek</strong>
+<p>Kenyalnya dapet, cuko-nya nampol!</p>
+</div>
+</article>
+
+<article class="showcase-photo-card">
+<img src="images/kue-lapis-kojo.jpg" alt="Kue Lapis Kojo">
+<div>
+<strong>Lapis Kojo</strong>
+<p>Warna cantik dan karakter manis legit cocok jadi aksen visual kategori.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<h3 class="category-result-title" id="category-result-title">Pilih kategori terlebih dahulu</h3>
+
+<!-- untuk hasil kategori -->
+<div class="card-container" id="category-recipes"></div>
+
+</div>
+
+<!-- untuk footer -->
+<footer>
+<div class="about-footer">
+<p>Dapur Nusantara adalah website yang menyediakan berbagai resep masakan khas Indonesia yang mudah dipelajari oleh siapa saja. Website ini dibuat untuk membantu masyarakat belajar memasak dan melestarikan kuliner Nusantara.</p>
+</div>
+<p>&copy; 2026 Dapur Nusantara</p>
+</footer>
+<script src="js/recipe-data.js"></script>
+<script src="js/recipes.js"></script>
+</body>
+</html>
+

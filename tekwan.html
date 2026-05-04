@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tekwan Palembang - Dapur Nusantara</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" href="images/LOGO-circle.png">
+</head>
+
+<body>
+
+<!-- untuk header -->
+<header>
+    <div class="brand">
+<div class="brand-mark">
+<img src="images/LOGO-circle.png" alt="Logo Dapur Nusantara" class="brand-logo">
+</div>
+<h1>Dapur Nusantara</h1>
+</div>
+    <!-- untuk navbar -->
+<nav>
+        <a href="index.html">Home</a>
+        <a href="kategori.html">Kategori</a>
+        <a href="simpanan.html">Favorite</a>
+    </nav>
+</header>
+
+<!-- untuk isi resep -->
+<div class="container detail-page">
+
+    <!-- untuk kotak resep -->
+    <div class="card detail" data-recipe="tekwan">
+        <h1 style="text-align: center;">Tekwan Palembang</h1>
+        <br>
+        <!-- untuk tombol simpan -->
+        <button class="save-btn" type="button" onclick="toggleSaveRecipe('tekwan')" aria-label="Simpan ke Favorite" title="Simpan ke Favorite">
+            <svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.25 21 12 17.25 6.75 21V5.25A1.5 1.5 0 0 1 8.25 3.75h7.5a1.5 1.5 0 0 1 1.5 1.5V21Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+        </button>
+        <!-- untuk gambar resep -->
+        <img src="images/tekwan.jpg" alt="Tekwan">
+
+        <!-- untuk deskripsi resep -->
+        <p class="desc">
+            Tekwan adalah sup khas Palembang berbahan dasar ikan dengan bakso ikan kecil,
+            disajikan bersama bihun, jamur kuping, dan kuah kaldu yang gurih.
+        </p>
+
+        <!-- untuk bahan -->
+        <div class="section">
+            <h3>Bahan Bakso Tekwan</h3>
+            <ul>
+                <li>250 gr ikan tenggiri giling</li>
+                <li>100 gr tepung sagu</li>
+                <li>1 sdt garam</li>
+                <li>1/2 sdt merica</li>
+                <li>50 ml air es</li>
+            </ul>
+        </div>
+
+        <!-- untuk bahan -->
+        <div class="section">
+            <h3>Bahan Kuah</h3>
+            <ul>
+                <li>1,5 liter air kaldu ayam atau ikan</li>
+                <li>2 buah tomat</li>
+                <li>5 siung bawang putih</li>
+                <li>2 batang daun bawang</li>
+                <li>1 sdm kecap ikan</li>
+                <li>Garam dan gula secukupnya</li>
+                <li>Jamur kuping, bihun, dan seledri</li>
+            </ul>
+        </div>
+
+        <!-- untuk langkah -->
+        <div class="section">
+            <h3>Cara Membuat</h3>
+            <ol>
+                <li>Campur bahan bakso, aduk rata lalu bentuk bulatan kecil.</li>
+                <li>Rebus hingga mengapung, lalu angkat.</li>
+                <li>Tumis bawang putih hingga harum, lalu masukkan ke kaldu.</li>
+                <li>Tambahkan tomat, bumbu, dan daun bawang.</li>
+                <li>Masukkan tekwan, bihun, dan jamur, lalu masak sebentar.</li>
+                <li>Sajikan dengan taburan seledri.</li>
+            </ol>
+        </div>
+
+        <!-- untuk tombol kembali -->
+        <a href="index.html" class="btn">&larr; Kembali ke Home</a>
+    </div>
+
+</div>
+
+<!-- untuk footer -->
+<footer>
+    <p>&copy; 2026 Dapur Nusantara</p>
+</footer>
+<script src="js/recipe-data.js"></script>
+<script src="js/recipes.js"></script>
+
+</body>
+</html>
+
